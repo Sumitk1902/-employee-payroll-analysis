@@ -1,5 +1,5 @@
 -- Employee & Payroll Analysis
--- Prepared by: Sumit Kolhe | MySQL 8.0+
+
 
 DROP DATABASE IF EXISTS employee_payroll_db;
 CREATE DATABASE employee_payroll_db;
